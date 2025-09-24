@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=ComputerPaddle
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ ComputerPaddle\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=ComputerPaddle()
+comment2.params=
+comment2.target=void\ createImage()
+comment3.params=
+comment3.target=void\ act()
+comment4.params=ball
+comment4.target=boolean\ checkBallCoordinate(Ball)
+comment5.params=
+comment5.target=void\ moveToTheMiddle()
+comment6.params=ball
+comment6.target=void\ checkBall(Ball)
+comment7.params=
+comment7.target=int\ getHypotenuse()
+numComments=8
